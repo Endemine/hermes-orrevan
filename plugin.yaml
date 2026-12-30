@@ -1,0 +1,11 @@
+name: orrevan
+kind: model-provider
+version: 1.0.0
+description: Orrevan model provider (OpenAI-compatible Chat Completions API) with live model discovery
+author: Orrevan
+requires_hermes: ">=1.0.0"
+requires_env:
+  - name: ORREVAN_API_KEY
+    description: Orrevan API key (starts with orv_)
+    secret: true
+    url: https://orrevan.com/developers
